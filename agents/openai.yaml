@@ -1,0 +1,6 @@
+interface:
+  display_name: "手机号快递汇总"
+  short_description: "用授权账号汇总手机号关联的在途与签收快递"
+  default_prompt: "使用 $parcel-phone-lookup 查询我的手机号下所有在途和已签收快递。"
+policy:
+  allow_implicit_invocation: true

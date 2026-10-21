@@ -1,0 +1,8 @@
+config.local.json
+.env
+.env.*
+*.png
+*.jpg
+*.jpeg
+*.webp
+screenshots/

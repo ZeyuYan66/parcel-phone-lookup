@@ -22,13 +22,13 @@ The availability of a phone search or aggregate package list depends on the acco
 
 The official Kuaidi100 Skill and MCP Server query logistics by tracking number. A phone number is not a universal phone-only parcel search key there.
 
-Use enrichment only when:
+Skip enrichment unless all three conditions hold.
 
-- the user has installed and configured the official Kuaidi100 Skill, or
-- the user has configured a separate compliant API integration, and
-- a carrier and tracking number have already been obtained from the authorized portal.
+- `enable_kuaidi100_enrichment` is explicitly true.
+- The user configured and authorized the provider.
+- The portal returned both carrier and tracking number.
 
-Call the official tracking-number lookup with the collected tracking number. Include the phone number only when the carrier API explicitly requires it. Before a call that can consume paid quota, ask for confirmation.
+Send the tracking number. If a provider also needs a phone number, obtain explicit consent before sharing it. Confirm any charge first.
 
 If enrichment is unavailable, present the portal data without inventing missing events.
 

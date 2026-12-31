@@ -27,7 +27,7 @@ Find visible in-transit and delivered parcels associated with an authorized reci
 4. Read the page before acting. If the user is signed out, request human help for the login step and continue only after the user confirms it is complete.
 5. Locate the portal's parcel list or recipient-phone search. Follow `references/browser-workflow.md`.
 6. Collect carrier, tracking number when available, normalized status, latest event, latest update time, and delivery or pickup information. Collect only fields needed for the answer.
-7. If a carrier or tracking number is present and the user has configured the optional Kuaidi100 skill, follow `references/provider-adapters.md` to enrich the record. Ask before any call that may consume paid quota.
+7. Skip enrichment unless `enable_kuaidi100_enrichment` is explicitly true, the carrier and tracking number are both known, and the user authorized the provider. Follow `references/provider-adapters.md` and confirm any paid call first.
 8. Normalize, deduplicate, and classify the records using `references/result-format.md`.
 9. Present in-transit parcels first and delivered parcels second. Add an exception or unknown section only when the source exposes such records.
 10. State the source and query time. If no records are found, say that the source returned no matching parcels; do not claim that no parcel exists.

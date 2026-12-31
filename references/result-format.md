@@ -4,7 +4,7 @@ Keep the portal's original wording for facts. Normalize the category labels only
 
 ## Status classes
 
-Treat records containing terms such as 已签收, 本人签收, 已代收, 已取件, 已妥投, or delivered as delivered.
+Read the latest event in full. A negation such as “未签收” or “not delivered” cannot confirm delivery. Give explicit failures and returns priority. Classify 已签收, 本人签收, 已代收, 已取件, 已妥投 or delivered as delivered when affirmative.
 
 Treat terms such as 已揽收, 运输中, 派送中, 待取件, 已到达, or out for delivery as in transit.
 
